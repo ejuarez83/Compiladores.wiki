@@ -1,3 +1,5 @@
+Los operadores lógicos son simbolos que se utilizan para establecer una determinada relacion entre dos datos, desde igualdad hasta la desigualdad total.  Se pueden usar en condicionantes para bloques o ciclos, y tambien para la asignacion de valores.
+
 Operadores lógicos admitidos:
 
 1. Igualacion
@@ -8,3 +10,5 @@ Operadores lógicos admitidos:
 6. Mayor o igual
 7. Menor o igual
 8. Parecido
+
+
