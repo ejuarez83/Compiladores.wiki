@@ -1,5 +1,5 @@
 [Operadores Lógicos](https://github.com/ejuarez83/Compiladores/wiki/Operadores-L%C3%B3gicos)
-Operadores aritmeticos
+[Operadores Aritméticos](https://github.com/ejuarez83/Compiladores/wiki/Operadores-aritm%C3%A9ticos)
 Procedimientos
 Funciones
 Tipos de datos
