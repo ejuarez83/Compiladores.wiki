@@ -1,4 +1,4 @@
-Operadores logicos admitidos:
+Operadores lógicos admitidos:
 
 1. Igualacion
 2. Mayor qué
