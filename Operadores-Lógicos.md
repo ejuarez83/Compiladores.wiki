@@ -10,5 +10,8 @@ Operadores lógicos admitidos:
 6. Mayor o igual
 7. Menor o igual
 8. Parecido
+1. And
+1. or
+
 
 
