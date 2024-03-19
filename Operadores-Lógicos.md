@@ -3,6 +3,7 @@ Los operadores lógicos son simbolos que se utilizan para establecer una determi
 Operadores lógicos admitidos:
 
 1. Igualacion
+
 2. Mayor qué
 3. Menor qué
 4. Asignación
