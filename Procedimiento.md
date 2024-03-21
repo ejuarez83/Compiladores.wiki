@@ -6,16 +6,23 @@ En su sinónimo en C++
 
 Void bitacora(String Error);
 
-Void bitacora(String Error){
+Void bitacora(String Error){ 
+
  printf("Mensaje de error ("+Error+")");
+
 }
 
 try {
+
    // Fragmento de código fuente
+
 }
 catch(exception ex) {
+
    // Llamada de un procedimiento para registrar un error en bitácora.
+
    bitacora(ex.message);
+
 }
 
 En 
