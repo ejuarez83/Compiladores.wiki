@@ -27,4 +27,15 @@ catch(exception ex) {
 
 En MarGCode
 
+laboratorio bitacoraAP*leguaje ErrorCP*PC*
 
+laboratorio bitacoraAP*leguaje ErrorCP*LA*
+  tituloAP*SC*Mensaje de error (SC*SM*ErrorSC*SM*)SM*CP*PC*
+LC*
+
+constanciaLA*
+  reporte Fragmento de código fuente
+LC*cierreAP*recuperacion exCP*LA*
+  reporte Llamada de un procedimiento para registrar un error en bitácora.
+  bitacoraAP*ex.mensajeriaCP*PC*
+LC*
