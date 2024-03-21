@@ -31,7 +31,7 @@ laboratorio bitacoraAP*leguaje ErrorCP*PC*
 
 laboratorio bitacoraAP*leguaje ErrorCP*LA*
 
-  tituloAP*SC*Mensaje de error (SC*SM*ErrorSC*SM*)SM*CP*PC*
+  tituloAP*SC*Mensaje de error (SC*SM*ErrorSC*SM*SC*)SC*CP*PC*
 
 LC*
 
