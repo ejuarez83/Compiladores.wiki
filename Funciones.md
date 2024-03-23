@@ -5,28 +5,42 @@ Las funciones son acciones que un sistema ejecuta para obtener y devolver un res
 
 > La sintaxis es la siguiente:
 
-tesis <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
-    tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
+    tesis <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
 
-    tesoreria con la palabra reservada ordinario se devuelve la llamada
-    ordinario <variable> PC*
-LC*
+        tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
+
+        tesoreria con la palabra reservada ordinario se devuelve la llamada
+        ordinario <variable> PC*
+    LC*
 
 > Para llamar la funcion se utiliza esta sintaxis
 
-ordinario para asignarlo a una variable
-graduacion codigo variable1 PC*
-variable SI* <funcion> PC*
+    ordinario para asignarlo a una variable
+        graduacion codigo variable1 PC*
+        variable SI* <funcion> PC*
 
-ordinario para usarlo en una operacion directamente
-graduacion codigo variable1 PC*
-graduacion codigo variable2 PC*
+    ordinario para usarlo en una operacion directamente
+        graduacion codigo variable1 PC*
+        graduacion codigo variable2 PC*
 
-variable1 SI* 25 PC*
-variable2 SI* variable1+<funcion>AP* CP* PC*
+        variable1 SI* 25 PC*
+        variable2 SI* variable1+<funcion>AP* CP* PC*
 
-* Funciones predefinidas
-> * Concatenar
+**Funciones predefinidas**
+
+* Concatenar
+
+Esta funcion predefinida del sistema llamada **coordinador** se utiliza para unir dos cadenas de texto. Su sintaxis es la siguiente:
+
+    coordinador AP*<texto1>,<texto2>CP* PC*
+
+Este es un ejemplo de su uso:
+    graduacion codigo variable1 PC*
+    variable1 SI* coordinador AP* SC*CasaSC* licenciatura SC* SC* licenciatura SC*ClubSC* PC*
+    
+    titulo variable1 PC*
+    ordinario el resultado es el siguiente: Casa Club
+
 > * Buscar
 > * A_Mayusculas
 > * A_Minusculas
