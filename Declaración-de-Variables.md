@@ -80,7 +80,7 @@ Dire1 LA* alumno LC* <nombre_bool1> PC* => Var { bool } es_mayor_edad ;
 Dire1 LA* alumno LC* <nombre_bool2> SI* AP* <nombre_bool1> MYQ* SI* <numero> CP* PC* =>  Var { bool } puede_votar = (edad >= 18);
 
 * ****
-* ****Declaración de una variable tipo STRING ****
+* Declaración de una variable tipo STRING 
 
 // Declaración de variable
 
