@@ -1,11 +1,11 @@
 Las funciones son acciones que un sistema ejecuta para obtener y devolver un resultado. Estas para ser llamadas necesitan o no recibir parametros para procesar, pero la diferencia primordial con un procedimiento es que sí devuelven un resultado.
-
+palabra
 * Definicion de funciones
 > Para definir funciones necesitamos usar la palabra reservada "tesis" que inicia la declaracion de la misma y para llamar una funcion podemos hacerlo con su nombre y parentesis, pudiendo ser asignado a una variable directamente.
 
 > La sintaxis es la siguiente:
 
-    tesis <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
+     tesis <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
 
         tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
 
