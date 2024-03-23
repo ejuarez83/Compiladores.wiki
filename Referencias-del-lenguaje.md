@@ -12,4 +12,4 @@
 > > 1. Numero_primo 
 > * Definicion de funciones
 6. Tipos de datos
-7. Declaracion de variables
+7. [Declaracion de variables](https://github.com/ejuarez83/Compiladores/wiki/Declaracion-de-Variables)
