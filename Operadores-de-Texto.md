@@ -1,4 +1,7 @@
 # Operadores de texto
+Los operadores de texto son símbolos o funciones que permiten realizar operaciones específicas en cadenas de caracteres. Estas operaciones son fundamentales en la manipulación y procesamiento de datos de tipo texto en programación.
+
+
 ## Concatenación
 Combina dos cadenas de texto en una sola cadena, colocando una después de la otra.
 ## Repetición
