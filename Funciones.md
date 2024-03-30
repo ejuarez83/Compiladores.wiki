@@ -7,15 +7,22 @@ Leyenda:
 
 $${\color{blue}palabras \space reservadas}$$
 
-$${\color{green}signos \space de \space agrupacion}$$
+$${\color{black}identificadores}$$
 
-$${\color{lightblue}parametros}$$
+$${\color{orange}cadenas \space y \space numeros}$$
 
-$${\color{blue}fin de linea \space reservadas}$$
+$${\color{red}operadores \space logicos, \space aritmeticos, \space y \space de \space asignacion}$$
+
+**$${\color{blue}signos \space de \space agrupacion \space y \space punteros}$$**
+
+$${\color{lightgreen}comentarios}$$
+
+$${\color{yellow}tipos \space de \space datos}$$
+
 
 > La sintaxis es la siguiente:
 $${\color{blue}tesis \space \color{white}nombre \space \color{lightgreen}{github}}$$
-     `$${\color{blue}Blue}$$` <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
+      <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
        <code style="color :  aqua">TESTE</code>
         tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
 
