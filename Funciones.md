@@ -5,7 +5,7 @@ palabra
 
 > La sintaxis es la siguiente:
 
-     tesis <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
+     **tesis**<span style="color:red">prueba</span> <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
 
         tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
 
