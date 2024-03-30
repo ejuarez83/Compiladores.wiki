@@ -3,10 +3,20 @@ palabra
 * Definicion de funciones
 > Para definir funciones necesitamos usar la palabra reservada "tesis" que inicia la declaracion de la misma y para llamar una funcion podemos hacerlo con su nombre y parentesis, pudiendo ser asignado a una variable directamente.
 
+Leyenda:
+
+$${\color{blue}palabras \space reservadas}$$
+
+$${\color{green}signos \space de \space agrupacion}$$
+
+$${\color{lightblue}parametros}$$
+
+$${\color{blue}fin de linea \space reservadas}$$
+
 > La sintaxis es la siguiente:
-
-     **tesis**<span style="color:red">prueba</span> <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
-
+$${\color{blue}tesis \space \color{white}nombre \space \color{lightgreen}{github}}$$
+     `$${\color{blue}Blue}$$` <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
+       <code style="color :  aqua">TESTE</code>
         tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
 
         tesoreria con la palabra reservada ordinario se devuelve la llamada
