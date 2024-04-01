@@ -1,4 +1,4 @@
-$${\color{red}Bienvenido \space \color{lightblue}a \space \color{lightgreen}Procedimiento con MarGCode}$$
+$${\color{red}Bienvenido \space \color{lightblue}a \space \color{lightgreen}Procedimiento-MarGCode}$$
 
 
 Son un tipo de subrutina que ejecuta un conjunto de acciones sin devolver valor alguno como resultado de dichas operaciones. Estos se identifican por su declaración Laboratorio AP*CP*.
