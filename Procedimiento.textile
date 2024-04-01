@@ -12,7 +12,7 @@ Void bitacora(String Error){
 
 }
 
-$${\color{blue}try {}$$
+$${\color{blue}"try {"}$$
 
    // Fragmento de código fuente
 
