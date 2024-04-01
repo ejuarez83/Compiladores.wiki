@@ -27,8 +27,8 @@ $${\color{red}constancia \space \color{grey}LA* }$$
 $${\color{green}reporte-Fragmento-de-código-fuente }$$
   
 $${\color{grey}LC* \space \color{red}cierre \space \color{grey}AP* \space \color{aqua}recuperacion \space \color{blue}ex \space \color{grey}CP* \space \color{grey}LA*}$$
-$${\color{green}reporte-Llamada-de-un-procedimiento-para-registrar-un-error-en-bitácora. }$$
-  
+
+$${\color{green}reporte-Llamada-de-un-procedimiento-para-registrar-un-error-en-bitacora}$$
 $${\color{blue}bitacora \space \color{grey}AP* \space \color{aqua}ex.mensajeria \space \color{grey}CP* \space \color{grey}PC*}$$
 
 $${\color{grey}LC*}$$
