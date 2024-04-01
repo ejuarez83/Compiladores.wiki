@@ -7,7 +7,8 @@ Ejemplo:
 
 En su sinónimo en C++
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/163563131/38691fc3-e55f-4177-bb8b-ec95fe988ae8">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/163563131/38a57e5d-410c-4c88-90c1-f84e4cdb72be">
+
 
 
 En MarGCode
