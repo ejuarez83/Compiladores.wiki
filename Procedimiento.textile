@@ -12,22 +12,22 @@ En su sinónimo en C++
 
 En MarGCode
 
-laboratorio bitacoraAP*leguaje ErrorCP*PC*
+$${\color{aqua}laboratorio \space \color{blue}bitacora \space \color{grey}AP* \space \color{aqua}lenguaje \space \color{blue}Error \space \color{grey}PC*}$$
 
-laboratorio bitacoraAP*leguaje ErrorCP*LA*
 
-  tituloAP*SC*Mensaje de error (SC*SM*ErrorSC*SM*SC*)SC*CP*PC*
+$${\color{aqua}laboratorio \space \color{blue}bitacora \space \color{grey}AP* \space \color{aqua}lenguaje \space \color{blue}Error \space \color{grey}PC* \space \color{grey}LA*}$$
 
-LC*
+$${\color{red}titulo \space \color{grey}AP* \space \color{orange}SC*Mensaje-de-error-(SC* \space \color{yellow}SM* \space \color{blue}Error \space \color{yellow}SM* \space \color{orange}SC*)SC* \space \color{grey}CP* \space \color{grey}PC*}$$
 
-constanciaLA*
+$${\color{grey}LC*}$$
 
-  reporte Fragmento de código fuente
+$${\color{red}constancia \space \color{grey}LA* }$$
 
-LC*cierreAP*recuperacion exCP*LA*
+$${\color{green}reporte-Fragmento-de-código-fuente }$$
+  
+$${\color{grey}LC* \space \color{red}cierre \space \color{grey}AP* \space \color{aqua}recuperacion \space \color{blue}ex \space \color{grey}CP* \space \color{grey}LA*}$$
+$${\color{green}reporte-Llamada-de-un-procedimiento-para-registrar-un-error-en-bitácora. }$$
+  
+$${\color{blue}bitacora \space \color{grey}AP* \space \color{aqua}ex.mensajeria \space \color{grey}CP* \space \color{grey}PC*}$$
 
-  reporte Llamada de un procedimiento para registrar un error en bitácora.
-
-  bitacoraAP*ex.mensajeriaCP*PC*
-
-LC*
+$${\color{grey}LC*}$$
