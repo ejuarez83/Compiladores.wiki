@@ -1,5 +1,5 @@
-$${\color{red}Welcome \space \color{lightblue}to \space \color{lightgreen}Github}$$
-<pre><code color:red>text</code></pre>
+$${\color{red}Bienvenido \space \color{lightblue}a \space \color{lightgreen}Procedimiento con MarGCode}$$
+
 
 Son un tipo de subrutina que ejecuta un conjunto de acciones sin devolver valor alguno como resultado de dichas operaciones. Estos se identifican por su declaración Laboratorio AP*CP*.
 
@@ -7,26 +7,8 @@ Ejemplo:
 
 En su sinónimo en C++
 
-Void bitacora(String Error);
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/163563131/38691fc3-e55f-4177-bb8b-ec95fe988ae8">
 
-Void bitacora(String Error){ 
-
- printf("Mensaje de error ("+Error+")");
-
-}
-
-$${\color{blue}try }$${
-
-   // Fragmento de código fuente
-
-}
-catch(exception ex) {
-
-   // Llamada de un procedimiento para registrar un error en bitácora.
-
-   bitacora(ex.message);
-
-}
 
 En MarGCode
 
