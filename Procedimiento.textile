@@ -1,3 +1,6 @@
+$${\color{red}Welcome \space \color{lightblue}to \space \color{lightgreen}Github}$$
+<pre><code color:red>text</code></pre>
+
 Son un tipo de subrutina que ejecuta un conjunto de acciones sin devolver valor alguno como resultado de dichas operaciones. Estos se identifican por su declaración Laboratorio AP*CP*.
 
 Ejemplo:
