@@ -1,0 +1,29 @@
+Los operadores lógicos son símbolos que se utilizan para establecer una determinada relación entre dos datos, desde igualdad hasta la desigualdad total.  Se pueden usar en condicionantes para bloques o ciclos, y también para la asignación de valores.
+
+Operadores lógicos admitidos:
+
+
+>- Igualación
+
+>Igualación (SI*)
+La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro.
+<argumento 1> SI* <argumento 2>
+
+![image](https://github.com/ejuarez83/Compiladores/assets/129028637/98b0bdbb-b151-47ed-943d-e97409eabc6f)
+
+título Variable2
+
+Este ejemplo asignará el valor de 20 a la variable Variable2. Luego, se imprimirá el valor de Variable2.
+
+2. Mayor qué
+3. Menor qué
+4. Asignación
+5. No igual
+6. Mayor o igual
+7. Menor o igual
+8. Parecido
+9. And
+10. or
+
+
+
