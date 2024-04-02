@@ -2,14 +2,10 @@ Los operadores lógicos son símbolos que se utilizan para establecer una determ
 
 Operadores lógicos admitidos:
 
-
->- Igualación
-
+>Igualación
 >Igualación (SI*)
 La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro.
 <argumento 1> SI* <argumento 2>
-
-![image](https://github.com/ejuarez83/Compiladores/assets/129028637/98b0bdbb-b151-47ed-943d-e97409eabc6f)
 
 título Variable2
 
