@@ -123,12 +123,13 @@ Reporte Definición de una clase
 
 Reporte Atributo privado            
 
-`LA* privado:                         => { private:`
+`LA* privado DP*                         => { private:`
 
-`lenguaje <nombre_de_atributo>; LC*   => String miAtributo; }`
+`lenguaje <nombre_de_atributo> PC* LC*   => String miAtributo; }`
 
-Aqui definimos una clase llamada `"miClase"` con el atributo public, y luego se declarar un atributo privado de tipo String que en este caso es miAtributo. 
+Aqui definimos una clase llamada `"miClase"` con el atributo public booleano , y luego se declarar un atributo privado de tipo String que en este caso es miAtributo. 
 
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/13c0297f-ef7e-4156-bb35-0e862e7f8b40)
 
 
 
