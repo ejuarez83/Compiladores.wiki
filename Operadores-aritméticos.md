@@ -11,11 +11,11 @@ La suma se realiza mediante el operador aritmético suma (SM*), el cual requiere
 `<argumento 1> SM* <argumento 2> =`
 
 Ejemplo de uso:
-// Declaración de variable y operación de suma
+Reporte Declaración de variable y operación de suma
 
 `dire1 codigo Variable1 Variable1 SI* AP* 5 SM* 10CP*`
 
-// Imprimir el resultado
+Reporte Imprimir el resultado
 
 `titulo Variable1`
 
@@ -23,7 +23,7 @@ Este ejemplo realiza la suma de 5 y 10, y almacena el resultado en la variable `
 
 Luego, imprime el valor de `Variable1`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/dfe83a7c-88f6-4c6c-a31a-587555e633bc)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/ffcba59e-d8f2-469d-9122-0243d748cb1b)
 
 ***
 
@@ -35,17 +35,18 @@ La resta se realiza mediante el operador aritmético resta (MS*), el cual requie
 
 Ejemplo de uso:
 
-// Declaración de variable y operación de resta
+Reporte Declaración de variable y operación de resta
 
 `dire1 código Variable2 Variable2 SI* AP* 20 MS 8CP*`
 
-// Imprimir el resultado
+Reporte Imprimir el resultado
 
 `título Variable2`
 
 Este ejemplo realizará la resta de 8 a 20 y guardará el resultado en la variable `Variable2`. Luego, se imprimirá el valor de `Variable2`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/8e35807d-201c-4797-8ba0-f6eed67ff321)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/7829ecc6-7f16-4d78-8b68-16059c1e42e9)
+
 
 ***
 
@@ -57,17 +58,18 @@ La multiplicación se realiza mediante el operador aritmético multiplicación (
 
 Ejemplo de uso:
 
-// Declaración de variable y operación de multiplicación
+Reporte Declaración de variable y operación de multiplicación
 
 `dire1 código Variable3 Variable3 SI* AP* 6 SP* 3CP*`
 
-// Imprimir el resultado
+Reporte Imprimir el resultado
 
 `título Variable3`
 
 Este ejemplo realizará la multiplicación de 6 por 3 y guardará el resultado en la variable `Variable3`. Luego, se imprimirá el valor de `Variable3`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/7f971d89-fd37-4edb-8c54-5c400cd1e99b)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/3fd8cf47-e98e-499b-830a-638a86c8b1aa)
+
 
 ***
 
@@ -79,17 +81,17 @@ La división se realiza mediante el operador aritmético división (SD*), el cua
 
 Ejemplo de uso:
 
-// Declaración de variable y operación de división
+Reporte Declaración de variable y operación de división
 
 `dire1 codigo Variable4 Variable4 SI* AP* 15 SD* 5CP*`
 
-// Imprimir el resultado
+Reporte Imprimir el resultado
 
 `titulo Variable4`
 
 Este ejemplo realizará la división de 15 entre 5 y guardará el resultado en la variable `Variable4`. Luego, se imprimirá el valor de `Variable4`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/ee26b1a5-bb35-41a1-928a-1e4e241d0fe4)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/20333986-0812-4435-8873-3959415b0da5)
 
 ***
 
@@ -101,16 +103,14 @@ La potenciación se realiza mediante el operador aritmético potenciación (PS*)
 
 Ejemplo de uso:
 
-// Declaración de variable y operación de potenciación
+Reporte Declaración de variable y operación de potenciación
 
 `dire1 codigo Variable5 Variable5 SI* AP* 2 PS* 3CP*`
 
-// Imprimir el resultado
+Reporte Imprimir el resultado
 
 `titulo Variable5`
 
 Este ejemplo elevará 2 a la potencia de 3 y guardará el resultado en la variable `Variable5`. Luego, se imprimirá el valor de `Variable5`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/e6bc54f6-6a79-4dd1-9680-fd0b17b64ffe)
-
-
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/f31194ce-0377-4e74-89cc-bd87130cdab4)
