@@ -166,9 +166,10 @@ Reporte Definición de una clase
 # Impresión de Mensaje En Consola
 
 Reporte Impresión de un mensaje a consola
+
 `titulo SC* Hola, mundo! SC* PC*   =>  Printf "Hola, Mundo!";`
 
-
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/01ec0a65-4202-4f01-8b8e-1e3ba1f6cb16)
 
 
 
