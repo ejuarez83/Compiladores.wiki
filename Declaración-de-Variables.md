@@ -1,10 +1,10 @@
-**Declaración de Variables:**
+# Declaración de Variables:
 
 *La declaración de variables nos permite reservar un espacio en la memoria para poder guardar o almacenar los datos que nosotros le asignemos y así poder usarlos en un programa.*
 
 ***
 
-* ****Declaración de una variable tipo INT****
+* ### Declaración de una variable tipo INT
 
 // Declaración de variable entera
 
@@ -20,7 +20,7 @@
 
 
 * ****
-* ****Declaración de una variable tipo FLOAT****
+* ### Declaración de una variable tipo FLOAT
 
 // Declaración 
 
@@ -35,7 +35,7 @@
 `Dire1 LA* nombre LC* <nombre_float2> SI*  <nombre_float1> SP* <numero> PC* =>  Var { float } nuevo_valor = altura * 2;`
 
 * ****
-* ****Declaración de una variable tipo DOUBLE****
+* ### Declaración de una variable tipo DOUBLE
 
 // Declaración de variable
 
@@ -50,7 +50,7 @@
 `Dire1 LA* ingenieria LC* <nombre_double2> SI* <nombre_double1> SP* <numero> SP* <numero> PC* =>  Var { double } area = pi * 3 * 4;`
 
 * ****
-* ****Declaración de una variable tipo CHAR****
+* ### Declaración de una variable tipo CHAR
 
 // Declaración de variable
 
@@ -65,7 +65,7 @@
 `Dire1 LA* carnet LC* <nombre_char2> SI* <nombre_char1> SM* <numero> PC* =>  Var { char } siguiente = inicial + 1;`
 
 * ****
-* ****Declaración de una variable tipo BOOL****
+* ### Declaración de una variable tipo BOOL
 
 // Declaración de variable
 
@@ -80,7 +80,7 @@
 `Dire1 LA* alumno LC* <nombre_bool2> SI* AP* <nombre_bool1> MYQ* SI* <numero> CP* PC* =>  Var { bool } puede_votar = (edad >= 18);`
 
 * ****
-* Declaración de una variable tipo STRING 
+* ### Declaración de una variable tipo STRING 
 
 // Declaración de variable
 
@@ -93,3 +93,18 @@
 // Operaciones
 
 `Dire1 LA* lenguaje LC* <nombre_string2> SI* SC* <caract> SC* SM* <nombre_string1> PC* =>  Var { string } saludo = "Hola, " + nombre;`
+
+
+***
+
+# Clases, Atributos e Instancias
+
+***
+
+***Las clases** son una clase es un modelo o plantilla para crear objetos. definen los atributos y métodos que los objetos de esa clase tendrán.*
+
+***Los atributos** son variables que pertenecen a una clase. Representan las características o propiedades de los objetos de esa clase.*
+
+***Los constructores** son un método especial de una clase que se llama automáticamente cuando se crea un objeto de esa clase. Se utiliza para inicializar los atributos de los objetos.*
+
+***Una instancia** es un objeto específico creado a partir de una clase. Cada instancia tiene sus propios valores para los atributos de la clase y puede llamar a los métodos definidos en esa clase.*
