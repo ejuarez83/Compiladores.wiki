@@ -157,3 +157,11 @@ Reporte Definición de una clase
     titulo AP* SC* Las <frutas> son de color <color> C* uva P* obtenerNombre AP* CP* C* uva P* obtenerColor AP* CP* CP* PC*
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163564619/540f08a8-391c-41dc-bce4-5c2172ad5a25)
+
+
+
+***
+
+
+# Clases, Atributos, Constructores e Instancias
+
