@@ -163,5 +163,12 @@ Reporte Definición de una clase
 ***
 
 
-# Clases, Atributos, Constructores e Instancias
+# Impresión de Mensaje En Consola
+
+Reporte Impresión de un mensaje a consola
+`titulo SC* Hola, mundo! SC* PC*   =>  Printf "Hola, Mundo!";`
+
+
+
+
 
