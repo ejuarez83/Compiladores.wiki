@@ -132,4 +132,3 @@ Aqui definimos una clase llamada `"miClase"` con el atributo public booleano , y
 ![image](https://github.com/ejuarez83/Compiladores/assets/163564619/13c0297f-ef7e-4156-bb35-0e862e7f8b40)
 
 
-
