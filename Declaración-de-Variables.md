@@ -97,7 +97,7 @@ Reporte Operaciones
 
 ***
 
-# Clases, Atributos e Instancias
+# Clases, Atributos, Constructores e Instancias
 
 ***
 
@@ -113,22 +113,47 @@ Reporte Operaciones
 ***
 
 
-* ### Declaracion de una Clase
-
-Ejemplo de declaracion de una clase: 
+* ### Ejemplo
 
 Reporte Definición de una clase
+    graduación clase Fruta LA*
+    Privado lenguaje nombre PC*
+    Privado lenguaje color PC*
+    Privado alumno madura PC*
 
-`graduacion LA* alumno LC* <nombre_de_clase> => Public { bool } miClase`
+    Reporte Constructor
+    tesis Fruta AP* lenguaje nombre C* lenguaje color C* alumno madura CP*
+    LA*
+        diplomado P* nombre SI* nombre PC*
+        diplomado P* color SI* color PC*
+        diplomado P* madura SI* madura PC*
+    LC*
 
-Reporte Atributo privado            
+    Reporte Método para obtener el nombre de la fruta
+    graduacion lenguaje obtenerNombre AP* CP* LA*
+        grado diplomado P* nombre PC*
+    LC*
 
-`LA* privado DP*                         => { private:`
+    reporte Método para obtener el color de la fruta
+    graduacion lenguaje obtenerColor AP* CP* LA*
+        grado diplomado P* color PC*
+    LC*
 
-`lenguaje <nombre_de_atributo> PC* LC*   => String miAtributo; }`
+    Reporte Método para verificar si la fruta está madura
+    graduacion alumno estaMadura AP* CP* LA*
+        grado diplomado P* madura PC*
+    LC*
+    LC*
+    código campus AP* CP* LA*
 
-Aqui definimos una clase llamada `"miClase"` con el atributo public booleano , y luego se declarar un atributo privado de tipo String que en este caso es miAtributo. 
+    Reporte Crear instancias de diferentes frutas
+    Fruta manzana SI* extraordinario Fruta AP* SC* Manzana SC* C* SC* Rojo SC* C* mora CP* PC*
+    Fruta banana SI* extraordinario Fruta AP* SC* Banana SC* C* SC* Amarillo SC* C* tramite CP* PC*
+    Fruta uva SI* extraordinario Fruta AP* SC* Uva SC* C* SC* Verde SC* C* mora CP* PC*
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/13c0297f-ef7e-4156-bb35-0e862e7f8b40)
+    Reporte Acceder a los atributos y métodos de las instancias
+    titulo AP* SC* La <fruta> es de color <color> C* manzana P* obtenerNombre AP* CP* C* manzana P* obtenerColor AP* CP* CP* PC*
+    titulo AP* SC* La <fruta> es de color <color> C* banana P* obtenerNombre AP* CP* C* banana P* obtenerColor AP* CP* CP* PC*
+    titulo AP* SC* Las <frutas> son de color <color> C* uva P* obtenerNombre AP* CP* C* uva P* obtenerColor AP* CP* CP* PC*
 
-
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/540f08a8-391c-41dc-bce4-5c2172ad5a25)
