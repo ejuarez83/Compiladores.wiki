@@ -4,23 +4,41 @@ Operadores lógicos admitidos:
 
 ***
 *Igualación (SI*)
-La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro, (argumento 1) SI* (argumento 2).
+La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro, dire1 SI* Variable2 .
+Se declara la variable "dire1" que se usará para almacenar el valor asignado.
+Se declara la variable "Variable2" que contiene el valor que queremos asignar a "dire1".
+Se declara la variable "SI*" que se utilizará como el operador aritmético igualación.
+Se asigna un valor a "Variable2" (20 en este caso).
+Luego, se realiza la operación de igualación utilizando el operador "SI*", lo que asigna el valor de "Variable2" a "dire1".
+Finalmente, se imprime el valor de "dire1", que debería ser 20 después de la operación de igualación.
 
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e73cf4ad-f606-4fb6-9a25-6ce1ab59965e">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/25b1d040-e4e4-4ef9-9384-9b22aa142c35">
 
 ***
 
 *Mayor qué (MYQ*)
-Mayor qué se realiza mediante el operador aritmético Mayor qué (MYQ*), el cual requiere dos argumentos. Este operador se utiliza para verificar el valor de un argumento con otro, (argumento 1) MYQ* (argumento 2).
+En este código, utilizamos "MYQ" como el operador de mayor que. Entonces le asignamos los valores de "INTa" y "INTb". Finalmente, imprimimos el valor del que sea mayor.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e73cf4ad-f606-4fb6-9a25-6ce1ab59965e">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/dad7489b-343e-471b-9ee1-d1c6ef026441">
+
+
 
 ***
-3. Menor qué
+*Menor qué (MEQ*)
+En este código, utilizamos “MEQ” como el operador de menor que. Entonces le asignamos los valores de “INTa” y “INTb”. Finalmente, imprimimos el valor del que sea menor.
+
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/55d9b871-961c-4bf5-a470-906a675bc570">
+
+
+
 
 ***
-4. Asignación
+*Asignación (SI*)
+En este código, utilizamos “SI*” como el operador de asignación. Entonces le asignamos un valor a  “INTx”. Finalmente, imprimimos el Reporte del valor de x es.
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/7bc308b2-5630-48d7-9521-700db13a634a">
+
+
 
 ***
 5. No igual
