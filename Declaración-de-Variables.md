@@ -6,98 +6,75 @@
 
 * ### Declaración de una variable tipo INT
 
-Reporte Declaración de variable entera
-
-`Dire1 LA* código LC* <nombre_int1> PC* => Var { int } edad ; `
-
-Reporte Asignación de valor
-
-`<nombre_int1> SI* <numero>  PC* => edad = 25;`
-
-Reporte Operaciones
-
-`Dire1 LA* código LC* <nombre_int2> SI* <nombre_var1> SM* <numero>  PC* => Var { int } resultado = edad + 5;`
-
+`codigo <nombre_variable> PC* => int miEntero;`
 
 * ****
+
 * ### Declaración de una variable tipo FLOAT
 
-Reporte Declaración 
-
-`Dire1 LA* nombre LC* <nombre_float1> PC* => Var { float } altura ;`
-
-Reporte Asignación de Valor
- 
-`<nombre_float1> SI* <numero>  PC* => altura = 1.75;`
-
-Reporte Operaciones
-
-`Dire1 LA* nombre LC* <nombre_float2> SI*  <nombre_float1> SP* <numero> PC* =>  Var { float } nuevo_valor = altura * 2;`
+`nombre <nombre_variable> PC* => float miFloat;`
 
 * ****
 * ### Declaración de una variable tipo DOUBLE
 
-Reporte Declaración de variable
-
-`Dire1 LA* ingenieria LC* <nombre_double1> PC* => Var { double } pi ;`
-
-Reporte Asignación de Valor
- 
-`<nombre_db1> SI* <numero> PC* => pi = 3.14159;`
-
-Reporte Operaciones
-
-`Dire1 LA* ingenieria LC* <nombre_double2> SI* <nombre_double1> SP* <numero> SP* <numero> PC* =>  Var { double } area = pi * 3 * 4;`
+`ingenieria <nombre_variable> PC* => double miDouble;`
 
 * ****
 * ### Declaración de una variable tipo CHAR
 
-Reporte Declaración de variable
-
-`Dire1 LA* carnet LC* <nombre_char1> PC* => Var { char } inicial ;`
-
-Reporte Asignación de Valor
- 
-`<nombre_char1> SI* CS* <valor_alfanum> CS* PC* => inicial = 'A';`
-
-Reporte Operaciones
-
-`Dire1 LA* carnet LC* <nombre_char2> SI* <nombre_char1> SM* <numero> PC* =>  Var { char } siguiente = inicial + 1;`
+`carnet <nombre_variable> PC* => char miCaract;`
 
 * ****
 * ### Declaración de una variable tipo BOOL
 
-Reporte Declaración de variable
-
-`Dire1 LA* alumno LC* <nombre_bool1> PC* => Var { bool } es_mayor_edad ;`
-
-Reporte Asignación de Valor
- 
-`<nombre_bool1> SI* mora PC* => es_mayor_edad = true;`
-
-Reporte Operaciones
-
-`Dire1 LA* alumno LC* <nombre_bool2> SI* AP* <nombre_bool1> MYQ* SI* <numero> CP* PC* =>  Var { bool } puede_votar = (edad >= 18);`
+`alumno <nombre_variable> PC* => bool miBooleano;`
 
 * ****
 * ### Declaración de una variable tipo STRING 
 
-Reporte Declaración de variable
+`lenguaje <nombre_variable> PC* => int miString;`
 
-`Dire1 LA* lenguaje LC* <nombre_string1> PC* => Var {string} nombre;`
 
-Reporte Asignación de Valor
- 
-`<nombre_string1> SI* SC* <nombre/caract> SC* PC* => nombre = "MarGCode";`
+***
+## Uso de tipo de variables en un ejemplo
 
-Reporte Operaciones
+`Código inge AP* CP* LA*`
 
-`Dire1 LA* lenguaje LC* <nombre_string2> SI* SC* <caract> SC* SM* <nombre_string1> PC* =>  Var { string } saludo = "Hola, " + nombre;`
+`código entero SI* 10 PC*`
+
+`float flotante SI* 3.14f PC*`
+
+`double doble SI* 2.71828 PC*`
+
+`char caracter SI* CS* A CS* PC*`
+
+`bool booleano SI* mora PC*`
+
+`string cadena SI* SC* Hola, mundo! SC* PC*`
+    
+`titulo AP* SC* Entero: <imprime valore int> SC* C* entero CP* PC*`
+
+`titulo AP* SC* Flotante: <imprime valore int> SC* C* flotante CP* PC*`
+
+`titulo AP* SC* Doble: <imprime valore int> SC* C* doble CP* PC*`
+
+`titulo AP* SC* Caracter: <imprime valore int> SC* C* carácter CP* PC*`
+
+`titulo AP* SC* Booleano: <imprime valore int> SC* C* booleano CP* PC*`
+
+`titulo AP* SC* Cadena: SC* <imprime valore int> SC* C* Hola, mundo! CP* PC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/e4bb5439-e5f4-4a0f-9569-f7572f91dbb1)
 
 
 ***
 
 # Clases, Atributos, Constructores e Instancias
+
 
 ***
 
