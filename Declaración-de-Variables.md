@@ -156,8 +156,7 @@ Reporte Definición de una clase
     titulo AP* SC* La <fruta> es de color <color> C* banana P* obtenerNombre AP* CP* C* banana P* obtenerColor AP* CP* CP* PC*
     titulo AP* SC* Las <frutas> son de color <color> C* uva P* obtenerNombre AP* CP* C* uva P* obtenerColor AP* CP* CP* PC*
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/540f08a8-391c-41dc-bce4-5c2172ad5a25)
-
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/336e5fe6-8f01-4efc-9c93-b42a9131c2f1)
 
 
 ***
@@ -169,7 +168,7 @@ Reporte Impresión de un mensaje a consola
 
 `titulo SC* Hola, mundo! SC* PC*   =>  Printf "Hola, Mundo!";`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/01ec0a65-4202-4f01-8b8e-1e3ba1f6cb16)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/ce165b83-4256-43e9-8496-9668468eff58)
 
 
 ***
@@ -180,13 +179,13 @@ Reporte Impresión de un mensaje a consola
 ## Ciclo For
 Reporte ciclo for para imprimir los números del 1 al 10
 
-`Código main AP* CP* LA*`
+`Código inge AP* CP* LA*`
 
 `Código i PC*`
 
 `Reporte ciclo for para imprimir los números del 1 al 10`
 
-`asignacion AP* i SI* 1 PC* i nim 10 PC* I MP* CP* LA*`
+`asignacion AP* i SI* 1 PC* i MEQ* 10 PC* i MP* CP* LA*`
 
 `titulo AP* <imprime resultado> C* i CP* PC*`
 
@@ -196,5 +195,27 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 `LC*`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/e3a0c85c-1940-40cf-b36c-156ac91fad36)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/1b890c20-d63c-471f-ae2a-668356e890c6)
+
+## Ciclo While
+
+`Código inge AP* CP* LA*`
+
+`int i SI* 1 PC*`
+
+`Reporte Ciclo while para imprimir los números del 1 al 10`
+
+`carrera AP* i NIM* 10 CP* LA*`
+
+`titulo AP* <imprime resultado> C* i CP* PC*`
+
+`i MP* PC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/edd4265d-0236-4306-aba6-afad07f15ad0)
+
+
 
