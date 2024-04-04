@@ -51,23 +51,31 @@ En este codigo utilizamos (tdif), El objetivo de este programa es comparar dos v
 
 ***
 *Mayor o igual (nsm*)
+utiliza el operador ficticio "nsm*" como una representación del operador "mayor o igual" ("≥"). El programa muestra el uso de esta comparación para determinar si un valor es mayor o igual que otro, y proporciona información sobre la relación entre las variables x e y mediante mensajes de salida.
+
 
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e388e1f7-0317-469b-8192-3f8268d970f8">
 
 
 ***
 *Menor o igual (NIM*)
+Utiliza el operador ficticio "NIM" como una representación del operador "menor o igual" ("≤"). El programa muestra el uso de esta comparación para determinar si un valor es menor o igual que otro, y proporciona información sobre la relación entre las variables x e y mediante mensajes de salida.
+
 
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/64064d8e-6a5f-4897-bef5-0de514d003fb">
 
 ***
 *Parecido (PR*)
+Este programa en C++ utiliza el operador ficticio "PR*" como una representación del símbolo "parecido" (≈) para comparar dos valores y determinar si son parecidos dentro de una cierta tolerancia. El programa proporciona un informe sobre la similitud de los valores a y b mediante mensajes de salida.
+
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/f60c7fb3-2a09-45cc-85d1-6daa08cedb0d">
 
 
 
 ***
 *And (biblioteca*)
+Este código utiliza la palabra "biblioteca" en lugar del operador && para realizar una operación lógica AND entre dos condiciones en C++. La salida del programa depende de los valores de x e y y de si ambas condiciones se evalúan como verdaderas o falsas.
+
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/63e20d56-cd67-4590-944a-c9103b287a4c">
 
 
@@ -75,6 +83,8 @@ En este codigo utilizamos (tdif), El objetivo de este programa es comparar dos v
 
 ***
 *or (aulamagna*)
+Este código utiliza la palabra "aulamagna" en lugar del operador || para realizar una operación lógica OR entre dos condiciones en C++. La salida del programa depende de los valores de x e y y de si al menos una de las condiciones se evalúa como verdadera.
+
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e814a881-0082-46f5-bb4a-1cc19c82c678">
 
 
