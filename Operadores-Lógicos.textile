@@ -3,7 +3,7 @@ Los operadores lógicos son símbolos que se utilizan para establecer una determ
 Operadores lógicos admitidos:
 
 ***
-*Igualación (SI*)
+*Igualación (II*)
 La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro, dire1 SI* Variable2 .
 Se declara la variable "dire1" que se usará para almacenar el valor asignado.
 Se declara la variable "Variable2" que contiene el valor que queremos asignar a "dire1".
@@ -13,7 +13,9 @@ Luego, se realiza la operación de igualación utilizando el operador "SI*", lo 
 Finalmente, se imprime el valor de "dire1", que debería ser 20 después de la operación de igualación.
 
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/25b1d040-e4e4-4ef9-9384-9b22aa142c35">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/d6189d55-2c28-4f2c-87f6-8f2f6bb6e54d">
+
+
 
 ***
 
@@ -41,22 +43,26 @@ En este código, utilizamos “SI*” como el operador de asignación. Entonces 
 
 
 ***
-5. No igual
+*No igual(SNI*) 
+En este codigo utilizamos (tdif), El objetivo de este programa es comparar dos variables enteras, x y y, e imprimir un mensaje indicando si son iguales o no.
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/3f003b42-6521-4195-a384-d16862828da9">
+
+
 
 ***
-6. Mayor o igual
+*Mayor o igual (nsm*)
 
 ***
-7. Menor o igual
+*Menor o igual (NIM*)
 
 ***
-8. Parecido
+*Parecido (PR*)
 
 ***
-9. *And
+*And (biblioteca*)
 
 ***
-10. *or
+*or (aulamagna*)
 
 
 
