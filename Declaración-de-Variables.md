@@ -179,15 +179,21 @@ Reporte Impresión de un mensaje a consola
 
 ## Ciclo For
 
-`Código main AP* CP* LA*
-    Código i PC*
-    Reporte ciclo for para imprimir los números del 1 al 10
-    asignacion AP* i SI* 1 PC* i ≤ 10 PC* I MP* CP* LA*
-        titulo AP* <imprime resultado> C* i CP* PC*
-    LC*
-    grado 0 PC*
-LC*`
+`Código main AP* CP* LA*`
 
+`Código i PC*`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/cd80df7b-86d0-452b-a812-262fe4d2db7e)
+`Reporte ciclo for para imprimir los números del 1 al 10`
+
+`asignacion AP* i SI* 1 PC* i nim 10 PC* I MP* CP* LA*`
+
+`titulo AP* <imprime resultado> C* i CP* PC*`
+
+`LC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/e3a0c85c-1940-40cf-b36c-156ac91fad36)
 
