@@ -197,6 +197,10 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163564619/1b890c20-d63c-471f-ae2a-668356e890c6)
 
+
+***
+
+
 ## Ciclo While
 
 `Código inge AP* CP* LA*`
@@ -217,5 +221,131 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163564619/edd4265d-0236-4306-aba6-afad07f15ad0)
 
+
+
+***
+
+## Ciclo Do-While
+
+`Código inge AP* CP* LA*`
+
+`retrasada carnet SP* frutas AC* CC* SI* LA* SC* manzana SC* C* SC* pera SC* C* SC* plátano SC* C* SC* uva SC* LC* PC*`
+
+`Reporte Ciclo Do - while`
+
+`titulo AP* SC* Ciclo do-while SC* CP* PC*`
+
+`código i SI* 0 PC*`
+
+`créditos LA*`
+
+`titulo AP* C* <imprime resultados> C* frutas AC* i CC* CP* PC*`
+
+`MP* I PC*`
+
+`LC* carrera AP* i MEQ* 4 CP* PC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/8bd7154c-fc2e-4b90-8dc7-5b1cb8e10122)
+
+
+***
+
+## Ciclo If
+
+`Código inge AP* CP* LA*`
+
+`código numero SI* 5 PC*`
+
+`Reporte Ciclo if para verificar si el número es positivo`
+
+`campus AP* <número> MYQ* 0 CP* LA*`
+
+`titulo AP* SC* El número es positivo SC* CP* PC*`
+
+`LC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/b1d8b20c-8529-4d7b-9b15-394e572dbc8a)
+
+
+***
+
+
+## Ciclo If-Else
+
+`Código inge AP* CP* LA*`
+
+`código numero SI* -5 PC*`
+
+`Reporte bloque if-else para verificar si el número es positivo o negativo`
+
+`campus AP* <numero> MYQ* 0 CP* LA*`
+
+`titulo AP* SC* El número es positivo SC* CP* PC*`
+
+`LC* aula LA*`
+
+`titulo AP* SC* El número es negativo o cero SC* CP* PC*`
+
+`LC*`
+
+`grado 0 PC*`
+
+`LC*
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/199eb0e1-aeb8-41ec-ba8a-2f4850a4f107)
+
+
+***
+
+
+## Ciclo Switch
+
+`Código inge AP* CP* LA*
+
+`retrasada carnet SP* fruta SI* SC* plátano SC* PC*
+
+`titulo AP* SC* Estructura de control switch SC* CP* PC*`
+
+`ordinario AP* fruta AC* 0 CC* CP* LA*`
+
+`caso CS* m CS* DP*`
+
+`titulo AP* SC* Es una manzana SC* CP* PC*`
+
+`descuento PC*`
+
+`caso CS* p CS* DP*`
+
+` titulo AP* SC* Es una pera SC* CP* PC*`
+
+` descuento PC*`
+
+`caso CS* s CS* DP*`
+
+`titulo AP* SC* Es una sandia SC* CP* PC*`
+
+`descuento PC*`
+
+`default:`
+
+`titulo AP* SC* No es ninguna de las frutas conocidas SC* CP* PC*`
+
+`LC*`
+
+`grado 0 PC*`
+
+`LC*`
+
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/a020cc65-8e3f-46cc-ad16-efd53f0f4ac1)
 
 
