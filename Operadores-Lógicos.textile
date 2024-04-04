@@ -52,17 +52,30 @@ En este codigo utilizamos (tdif), El objetivo de este programa es comparar dos v
 ***
 *Mayor o igual (nsm*)
 
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e388e1f7-0317-469b-8192-3f8268d970f8">
+
+
 ***
 *Menor o igual (NIM*)
 
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/64064d8e-6a5f-4897-bef5-0de514d003fb">
+
 ***
 *Parecido (PR*)
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/f60c7fb3-2a09-45cc-85d1-6daa08cedb0d">
+
+
 
 ***
 *And (biblioteca*)
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/63e20d56-cd67-4590-944a-c9103b287a4c">
+
+
+
 
 ***
 *or (aulamagna*)
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e814a881-0082-46f5-bb4a-1cc19c82c678">
 
 
 
