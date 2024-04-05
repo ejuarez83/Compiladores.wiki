@@ -336,25 +336,35 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 * ### Ejemplo
 
+
 `reporte Declaración de variable global 'aula'`
+
 `dire1 campus aula aula SI* AP*** 10 SM*** 10CP*`
-reporte Función que muestra el alcance de variables
-laboratorio sede alcanceVariableAP***CP* AC*
-    reporte Declaración de variable local 'grado'
-    dire1 grado grado grado SI* AP*** 5 SM*** 5CP*
-    reporte Imprimir el valor de 'grado' dentro de la función
-    titulo SC* grado SC*
-LC*
-inge aula ordinario AP***CP* AC*
-    reporte Declaración de variable local 'grado'
-    dire1 grado grado grado SI* AP*** 3 SM*** 3CP*
-    reporte Imprimir el valor de 'grado' dentro de la función inge
-    titulo SC* grado SC*
-    reporte Llamar a la función 'alcanceVariable' para mostrar el alcance de la variable local 'grado'
-    creditos sede alcanceVariable AP***CP*
-    reporte Imprimir el valor de la variable global 'aula'
-    Titulo SC* aula SC*
-LC*
+
+`reporte Función que muestra el alcance de variables`
+
+`laboratorio sede alcanceVariableAP***CP* AC*`
+
+`    reporte Declaración de variable local 'grado'`
+
+`    dire1 grado grado grado SI* AP*** 5 SM*** 5CP*`
+
+`    reporte Imprimir el valor de 'grado' dentro de la función`
+
+`    titulo SC* grado SC*``
+
+`LC*`
+
+``inge aula ordinario AP***CP* AC*``
+``    reporte Declaración de variable local 'grado'``
+``    dire1 grado grado grado SI* AP*** 3 SM*** 3CP*``
+``    reporte Imprimir el valor de 'grado' dentro de la función inge``
+``    titulo SC* grado SC*``
+``    reporte Llamar a la función 'alcanceVariable' para mostrar el alcance de la variable local 'grado'``
+``    creditos sede alcanceVariable AP***CP*``
+``    reporte Imprimir el valor de la variable global 'aula'``
+``    Titulo SC* aula SC*``
+``LC*``
 
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1a022821-0589-44fe-8fa4-35201d4a7d97)
