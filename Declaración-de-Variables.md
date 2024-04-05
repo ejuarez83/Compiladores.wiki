@@ -314,7 +314,7 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 `descuento PC*`
 
-`default:`
+`falta DP*`
 
 `titulo AP* SC* No es ninguna de las frutas conocidas SC* CP* PC*`
 
@@ -324,7 +324,4 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 `LC*`
 
-
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/a020cc65-8e3f-46cc-ad16-efd53f0f4ac1)
-
-
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/bd04f25d-db5f-4696-918b-01f23555ccb1)
