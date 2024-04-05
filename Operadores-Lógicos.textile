@@ -13,7 +13,8 @@ Luego, se realiza la operación de igualación utilizando el operador "SI*", lo 
 Finalmente, se imprime el valor de "dire1", que debería ser 20 después de la operación de igualación.
 
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/d6189d55-2c28-4f2c-87f6-8f2f6bb6e54d">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/7d1836cd-467d-4ded-b105-e0389e6b3f47">
+
 
 
 
@@ -22,7 +23,7 @@ Finalmente, se imprime el valor de "dire1", que debería ser 20 después de la o
 *Mayor qué (MYQ*)
 En este código, utilizamos "MYQ" como el operador de mayor que. Entonces le asignamos los valores de "INTa" y "INTb". Finalmente, imprimimos el valor del que sea mayor.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/dad7489b-343e-471b-9ee1-d1c6ef026441">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/6d7ec41d-763a-4454-a697-05fd64a1ef22">
 
 
 
@@ -30,45 +31,42 @@ En este código, utilizamos "MYQ" como el operador de mayor que. Entonces le asi
 *Menor qué (MEQ*)
 En este código, utilizamos “MEQ” como el operador de menor que. Entonces le asignamos los valores de “INTa” y “INTb”. Finalmente, imprimimos el valor del que sea menor.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/55d9b871-961c-4bf5-a470-906a675bc570">
-
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/3a39a02f-5abf-46e8-861b-4131ec01cb0e">
 
 
 
 ***
 *Asignación (SI*)
 En este código, utilizamos “SI*” como el operador de asignación. Entonces le asignamos un valor a  “INTx”. Finalmente, imprimimos el Reporte del valor de x es.
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/7bc308b2-5630-48d7-9521-700db13a634a">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/3546dae5-a6bf-4dd1-af88-83ab01965a54">
 
 
 
 ***
 *No igual(SNI*) 
 En este codigo utilizamos (tdif), El objetivo de este programa es comparar dos variables enteras, x y y, e imprimir un mensaje indicando si son iguales o no.
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/3f003b42-6521-4195-a384-d16862828da9">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/aa8e7cf4-1882-4fbd-b91a-67a7830410ff">
 
 
 
 ***
 *Mayor o igual (nsm*)
 utiliza el operador ficticio "nsm*" como una representación del operador "mayor o igual" ("≥"). El programa muestra el uso de esta comparación para determinar si un valor es mayor o igual que otro, y proporciona información sobre la relación entre las variables x e y mediante mensajes de salida.
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/8ff5b582-1849-4477-b0ac-b5f0043735ac">
 
-
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e388e1f7-0317-469b-8192-3f8268d970f8">
 
 
 ***
 *Menor o igual (NIM*)
 Utiliza el operador ficticio "NIM" como una representación del operador "menor o igual" ("≤"). El programa muestra el uso de esta comparación para determinar si un valor es menor o igual que otro, y proporciona información sobre la relación entre las variables x e y mediante mensajes de salida.
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/99d2eda4-b292-4666-b2fd-210b8945c53a">
 
-
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/64064d8e-6a5f-4897-bef5-0de514d003fb">
 
 ***
 *Parecido (PR*)
 Este programa en C++ utiliza el operador ficticio "PR*" como una representación del símbolo "parecido" (≈) para comparar dos valores y determinar si son parecidos dentro de una cierta tolerancia. El programa proporciona un informe sobre la similitud de los valores a y b mediante mensajes de salida.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/f60c7fb3-2a09-45cc-85d1-6daa08cedb0d">
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/bc4671f1-1fd2-4286-9e1d-4c1fc2c1e753">
 
 
 
@@ -76,16 +74,12 @@ Este programa en C++ utiliza el operador ficticio "PR*" como una representación
 *And (biblioteca*)
 Este código utiliza la palabra "biblioteca" en lugar del operador && para realizar una operación lógica AND entre dos condiciones en C++. La salida del programa depende de los valores de x e y y de si ambas condiciones se evalúan como verdaderas o falsas.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/63e20d56-cd67-4590-944a-c9103b287a4c">
-
-
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/db15a910-aec4-4ee0-9215-c5ca6feaa455">
 
 
 ***
 *or (aulamagna*)
 Este código utiliza la palabra "aulamagna" en lugar del operador || para realizar una operación lógica OR entre dos condiciones en C++. La salida del programa depende de los valores de x e y y de si al menos una de las condiciones se evalúa como verdadera.
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/e814a881-0082-46f5-bb4a-1cc19c82c678">
-
-
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/9ede17da-d699-4ab7-b721-7b3f779a78f7">
 
