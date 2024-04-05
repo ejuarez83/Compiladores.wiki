@@ -118,7 +118,8 @@ Este ejemplo elevará 2 a la potencia de 3 y guardará el resultado en la variab
 ***
 
 * ***6. Decremento (MM*)**
-El operador -- se utiliza para disminuir el valor de una variable en 1.
+
+El operador de decremento (--), cuando se coloca después de una variable (postdecremento), disminuye el valor de esa variable en 1 después de usar su valor actual en la expresión en la que aparece. Si se coloca antes de la variable (predecremento), disminuye el valor de la variable en 1 antes de usar su valor actual en la expresión en la que aparece.
 
 Ejemplo de uso:
 
@@ -127,7 +128,8 @@ Ejemplo de uso:
 ***
 
 * ***7. Incremento (MM*)**
-El operador -- se utiliza para disminuir el valor de una variable en 1.
+
+El operador de incremento (++), cuando se coloca después de una variable (postincremento), aumenta el valor de esa variable en 1 después de usar su valor actual en la expresión en la que aparece. Si se coloca antes de la variable (preincremento), aumenta el valor de la variable en 1 antes de usar su valor actual en la expresión en la que aparece.
 
 Ejemplo de uso:
 
