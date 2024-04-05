@@ -3,9 +3,8 @@ palabra
 * Definicion de funciones
 > Para definir funciones necesitamos usar la palabra reservada "tesis" que inicia la declaracion de la misma y para llamar una funcion podemos hacerlo con su nombre y parentesis, pudiendo ser asignado a una variable directamente.
 
-Leyenda:
-
-$${\color{blue}palabras \space reservadas}$$
+Leyenda: 
+palabras \space reservadas}$$
 
 $${\color{black}identificadores}$$
 
