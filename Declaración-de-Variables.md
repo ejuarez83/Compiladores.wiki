@@ -336,8 +336,8 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 * ### Ejemplo
 
-reporte Declaración de variable global 'aula'
-dire1 campus aula aula SI* AP*** 10 SM*** 10CP*
+`reporte Declaración de variable global 'aula'`
+`dire1 campus aula aula SI* AP*** 10 SM*** 10CP*`
 reporte Función que muestra el alcance de variables
 laboratorio sede alcanceVariableAP***CP* AC*
     reporte Declaración de variable local 'grado'
