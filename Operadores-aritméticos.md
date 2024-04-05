@@ -23,7 +23,7 @@ Este ejemplo realiza la suma de 5 y 10, y almacena el resultado en la variable `
 
 Luego, imprime el valor de `Variable1`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/ffcba59e-d8f2-469d-9122-0243d748cb1b)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/95d69b21-ee11-4b4e-9ef1-5bff5230bab0)
 
 ***
 
