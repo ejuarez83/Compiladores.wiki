@@ -4,7 +4,7 @@ Los operadores aritméticos en el lenguaje MarGCode son esenciales para realizar
 
 ***
 
-* ***1. Suma (SM*)**
+# * ***1. Suma (SM*)**
 
 La suma se realiza mediante el operador aritmético suma (SM*), el cual requiere por lo menos dos argumentos. Este operador se utiliza para sumar dos o más números entre sí. 
 
