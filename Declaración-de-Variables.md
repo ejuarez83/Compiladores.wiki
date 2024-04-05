@@ -391,7 +391,6 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 * ### Ejemplo
 
-```
 `dire1 clase Rectangulo Rectangulo clase tesis LA*`
 
 `graduacionDP*`
@@ -419,8 +418,6 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 `calcularPerimetroAP*baseC* alturaCP*`
 
 `LC*`
-
-
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1fd00e70-1eb0-4c52-a590-75fcf663c942)
 
