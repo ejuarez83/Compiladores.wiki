@@ -325,3 +325,40 @@ Reporte ciclo for para imprimir los números del 1 al 10
 `LC*`
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163564619/bd04f25d-db5f-4696-918b-01f23555ccb1)
+
+***
+
+# Alcance de Variables
+
+***
+
+El alcance de una variable se refiere a la parte del código donde esa variable es válida y puede ser utilizada, especifica dónde y cuándo una variable puede ser referenciada en un programa.
+
+* ### Ejemplo
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1a022821-0589-44fe-8fa4-35201d4a7d97)
+
+
+***
+
+# Métodos y Parámetros
+
+***
+
+***Los métodos *** se utilizan para encapsular la lógica de procesamiento y manipulación de datos dentro de un objeto, lo que ayuda a organizar y modularizar el código de manera efectiva.
+
+***Los parámetros *** permiten que las funciones sean más flexibles y reutilizables al permitir que diferentes valores se pasen a la misma función.
+
+* ### Ejemplo
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1fd00e70-1eb0-4c52-a590-75fcf663c942)
+
+***
+
+# Enumeraciones
+
+***
+También conocida como enum,es un tipo de dato que permite definir un conjunto de constantes con nombres simbólicos, son útiles para definir un conjunto limitado de valores que están relacionados de alguna manera. Por ejemplo, se podría usar una enumeración para representar los días de la semana, los meses del año, los estados civiles, etc.
+
+* ### Ejemplo
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/52945ab2-ff8a-4628-aec9-5852f26f1cba)
