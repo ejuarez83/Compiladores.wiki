@@ -4,17 +4,10 @@ Operadores lógicos admitidos:
 
 ***
 *Igualación (II*)
-La igualación se realiza mediante el operador aritmético igualación (SI*), el cual requiere dos argumentos. Este operador se utiliza para asignar el valor de un argumento a otro, dire1 SI* Variable2 .
-Se declara la variable "dire1" que se usará para almacenar el valor asignado.
-Se declara la variable "Variable2" que contiene el valor que queremos asignar a "dire1".
-Se declara la variable "SI*" que se utilizará como el operador aritmético igualación.
-Se asigna un valor a "Variable2" (20 en este caso).
-Luego, se realiza la operación de igualación utilizando el operador "SI*", lo que asigna el valor de "Variable2" a "dire1".
-Finalmente, se imprime el valor de "dire1", que debería ser 20 después de la operación de igualación.
+La igualación se realiza mediante el operador aritmético igualación (II*), Este operador se utiliza para asignar el valor de un argumento a otro, II*.  Lo que hacemos es comparar si el valor de x es igual al valor de y utilizando II en lugar de ==. II parece ser un sustituto para el operador de igualdad ==.
 
 
-<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/7d1836cd-467d-4ded-b105-e0389e6b3f47">
-
+<img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/a8bdbb15-0bdc-4cde-9247-00cb40014fa2">
 
 
 
