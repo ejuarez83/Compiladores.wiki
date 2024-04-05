@@ -385,9 +385,9 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 ***
 
-***Los métodos *** se utilizan para encapsular la lógica de procesamiento y manipulación de datos dentro de un objeto, lo que ayuda a organizar y modularizar el código de manera efectiva.
+Los métodos se utilizan para encapsular la lógica de procesamiento y manipulación de datos dentro de un objeto, lo que ayuda a organizar y modularizar el código de manera efectiva.
 
-***Los parámetros *** permiten que las funciones sean más flexibles y reutilizables al permitir que diferentes valores se pasen a la misma función.
+Los parámetros permiten que las funciones sean más flexibles y reutilizables al permitir que diferentes valores se pasen a la misma función.
 
 * ### Ejemplo
 
