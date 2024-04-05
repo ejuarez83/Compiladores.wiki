@@ -69,7 +69,8 @@
 
 `LC*`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/e4bb5439-e5f4-4a0f-9569-f7572f91dbb1)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/2ec6dcd7-ecd9-4206-9e9e-ffb59d8cb50c)
+
 
 
 ***
