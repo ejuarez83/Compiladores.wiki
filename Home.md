@@ -1,1 +1,1 @@
-Welcome to the Compiladores wiki!
+Welcome to the MarGCode wiki!
