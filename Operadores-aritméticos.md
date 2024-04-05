@@ -4,7 +4,7 @@ Los operadores aritméticos en el lenguaje MarGCode son esenciales para realizar
 
 ***
 
-# * ***1. Suma (SM*)**
+#  ***1. Suma (SM*)**
 
 La suma se realiza mediante el operador aritmético suma (SM*), el cual requiere por lo menos dos argumentos. Este operador se utiliza para sumar dos o más números entre sí. 
 
@@ -27,7 +27,7 @@ Luego, imprime el valor de `Variable1`.
 
 ***
 
-* ***2. Resta (MS*)**
+# ***2. Resta (MS*)**
 
 La resta se realiza mediante el operador aritmético resta (MS*), el cual requiere al menos dos argumentos. Este operador se utiliza para restar un número de otro. 
 
@@ -50,7 +50,7 @@ Este ejemplo realizará la resta de 8 a 20 y guardará el resultado en la variab
 
 ***
 
-* ***3. Multiplicación (SP*)**
+# ***3. Multiplicación (SP*)**
 
 La multiplicación se realiza mediante el operador aritmético multiplicación (SP*), el cual requiere al menos dos argumentos. Este operador se utiliza para multiplicar dos o más números. 
 
@@ -73,7 +73,7 @@ Este ejemplo realizará la multiplicación de 6 por 3 y guardará el resultado e
 
 ***
 
-* ***4. División (SD*)**
+# ***4. División (SD*)**
 
 La división se realiza mediante el operador aritmético división (SD*), el cual requiere al menos dos argumentos. Este operador se utiliza para dividir un número entre otro. 
 
@@ -95,7 +95,7 @@ Este ejemplo realizará la división de 15 entre 5 y guardará el resultado en l
 
 ***
 
-* ***5. Potenciación (PS*)**
+# ***5. Potenciación (PS*)**
 
 La potenciación se realiza mediante el operador aritmético potenciación (PS*), el cual requiere dos argumentos: la base y el exponente. Este operador se utiliza para elevar un número a una potencia determinada. 
 
@@ -117,7 +117,7 @@ Este ejemplo elevará 2 a la potencia de 3 y guardará el resultado en la variab
 
 ***
 
-* ***6. Decremento (MM*)**
+# ***6. Decremento (MM*)**
 
 El operador de decremento (--), cuando se coloca después de una variable (postdecremento), disminuye el valor de esa variable en 1 después de usar su valor actual en la expresión en la que aparece. Si se coloca antes de la variable (predecremento), disminuye el valor de la variable en 1 antes de usar su valor actual en la expresión en la que aparece.
 
@@ -127,7 +127,7 @@ Ejemplo de uso:
 
 ***
 
-* ***7. Incremento (MP*)**
+# ***7. Incremento (MP*)**
 
 El operador de incremento (++), cuando se coloca después de una variable (postincremento), aumenta el valor de esa variable en 1 después de usar su valor actual en la expresión en la que aparece. Si se coloca antes de la variable (preincremento), aumenta el valor de la variable en 1 antes de usar su valor actual en la expresión en la que aparece.
 
