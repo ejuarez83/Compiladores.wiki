@@ -4,7 +4,7 @@ Operadores lógicos admitidos:
 
 ***
 *Igualación (II*)
-La igualación se realiza mediante el operador aritmético igualación (II*), Este operador se utiliza para asignar el valor de un argumento a otro, II*.  Lo que hacemos es comparar si el valor de x es igual al valor de y utilizando II en lugar de ==. II parece ser un sustituto para el operador de igualdad ==.
+La igualación se realiza mediante el operador aritmético igualación (II*), Este operador se utiliza para asignar el valor de un argumento a otro, II*.  Lo que hacemos es comparar si el valor de x es igual al valor de y utilizando II en lugar de ==. II Es nuestro sustituto para el operador de igualdad ==.
 
 
 <img width="663" alt="image" src="https://github.com/ejuarez83/Compiladores/assets/129028637/a899ec5d-5e73-44df-aad2-dacd69d012df">
