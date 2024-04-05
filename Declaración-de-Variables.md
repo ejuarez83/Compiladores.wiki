@@ -43,15 +43,15 @@
 
 `código entero SI* 10 PC*`
 
-`float flotante SI* 3.14f PC*`
+`nombre flotante SI* 3.14f PC*`
 
-`double doble SI* 2.71828 PC*`
+`ingenieria doble SI* 2.71828 PC*`
 
-`char caracter SI* CS* A CS* PC*`
+`carnet caracter SI* CS* A CS* PC*`
 
-`bool booleano SI* mora PC*`
+`alumno booleano SI* mora PC*`
 
-`string cadena SI* SC* Hola, mundo! SC* PC*`
+`lenguaje cadena SI* SC* Hola, mundo! SC* PC*`
     
 `titulo AP* SC* Entero: <imprime valore int> SC* C* entero CP* PC*`
 
@@ -69,7 +69,7 @@
 
 `LC*`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/2ec6dcd7-ecd9-4206-9e9e-ffb59d8cb50c)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/9c29b83d-2bab-46ba-85ba-d1301c8282ae)
 
 
 
