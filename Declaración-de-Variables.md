@@ -336,6 +336,27 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 * ### Ejemplo
 
+reporte Declaración de variable global 'aula'
+dire1 campus aula aula SI* AP*** 10 SM*** 10CP*
+reporte Función que muestra el alcance de variables
+laboratorio sede alcanceVariableAP***CP* AC*
+    reporte Declaración de variable local 'grado'
+    dire1 grado grado grado SI* AP*** 5 SM*** 5CP*
+    reporte Imprimir el valor de 'grado' dentro de la función
+    titulo SC* grado SC*
+LC*
+inge aula ordinario AP***CP* AC*
+    reporte Declaración de variable local 'grado'
+    dire1 grado grado grado SI* AP*** 3 SM*** 3CP*
+    reporte Imprimir el valor de 'grado' dentro de la función inge
+    titulo SC* grado SC*
+    reporte Llamar a la función 'alcanceVariable' para mostrar el alcance de la variable local 'grado'
+    creditos sede alcanceVariable AP***CP*
+    reporte Imprimir el valor de la variable global 'aula'
+    Titulo SC* aula SC*
+LC*
+
+
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1a022821-0589-44fe-8fa4-35201d4a7d97)
 
 
@@ -350,6 +371,21 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 ***Los parámetros *** permiten que las funciones sean más flexibles y reutilizables al permitir que diferentes valores se pasen a la misma función.
 
 * ### Ejemplo
+
+dire1 clase Rectangulo Rectangulo clase tesis LA*
+graduacionDP*
+    ordinario metodo nombre calcularAreaAP**nombre baseC* nombre alturaCP* LA*
+        graduacion base SP* altura SI* SM* base SM* altura CP*
+   LC*
+    ordinario metodo nombre calcularPerimetroAP*nombre baseC* nombre alturaCP* LA*
+        graduacion 2 SM* AP* base SM* altura CP* CP*
+   LC*
+LC*
+inge ingreso ordinarioAP*CP* LA*
+    Rectangulo rect; dire1 base base base SI* AP* 5 SM* 5CP* dire1 altura altura altura SI* AP* 3 SM* 3CP*
+    creditos titulo rect calcularAreaAP*baseC* alturaCP* creditos titulo rect calcularPerimetroAP*baseC* alturaCP*
+LC*
+
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1fd00e70-1eb0-4c52-a590-75fcf663c942)
 
 ***
@@ -360,5 +396,20 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 También conocida como enum,es un tipo de dato que permite definir un conjunto de constantes con nombres simbólicos, son útiles para definir un conjunto limitado de valores que están relacionados de alguna manera. Por ejemplo, se podría usar una enumeración para representar los días de la semana, los meses del año, los estados civiles, etc.
 
 * ### Ejemplo
+
+graduacion dire1 enum DiasSemana LA*
+    LunesC*
+    MartesC*
+    MiércolesC*
+    JuevesC*
+    ViernesC*
+    SábadoC*
+    Domingo
+LC*
+
+inge ingreso ordinarioAP*CP* LA*
+    DiasSemana dia SI* Martes
+    creditos titulo SC*El día de la semana esDP* SC* dia
+LC*
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/52945ab2-ff8a-4628-aec9-5852f26f1cba)
