@@ -1,4 +1,4 @@
-**OPERADORES ARTMETICOS**
+#OPERADORES ARTMETICOS
 
 Los operadores aritméticos en el lenguaje MarGCode son esenciales para realizar operaciones matemáticas básicas entre números enteros. Estos operadores se utilizan para realizar cálculos numéricos y son fundamentales en la programación para manipular valores numéricos. A continuación, se presentan los operadores aritméticos admitidos en MarGCode:
 
