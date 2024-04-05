@@ -1,3 +1,4 @@
+
 # Declaración de Variables:
 
 *La declaración de variables nos permite reservar un espacio en la memoria para poder guardar o almacenar los datos que nosotros le asignemos y así poder usarlos en un programa.*
