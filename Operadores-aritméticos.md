@@ -23,7 +23,7 @@ Este ejemplo realiza la suma de 5 y 10, y almacena el resultado en la variable `
 
 Luego, imprime el valor de `Variable1`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163683488/95d69b21-ee11-4b4e-9ef1-5bff5230bab0)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/b033f56c-9b66-4cba-8e99-8ba67802e4f7)
 
 ***
 
@@ -45,7 +45,7 @@ Reporte Imprimir el resultado
 
 Este ejemplo realizará la resta de 8 a 20 y guardará el resultado en la variable `Variable2`. Luego, se imprimirá el valor de `Variable2`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/7829ecc6-7f16-4d78-8b68-16059c1e42e9)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/e8253f12-9b40-44d4-a624-641f4d668ed9)
 
 
 ***
@@ -68,7 +68,7 @@ Reporte Imprimir el resultado
 
 Este ejemplo realizará la multiplicación de 6 por 3 y guardará el resultado en la variable `Variable3`. Luego, se imprimirá el valor de `Variable3`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/3fd8cf47-e98e-499b-830a-638a86c8b1aa)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/572b03c3-4ac0-4a28-b75e-5bc01a50ddae)
 
 
 ***
@@ -91,7 +91,7 @@ Reporte Imprimir el resultado
 
 Este ejemplo realizará la división de 15 entre 5 y guardará el resultado en la variable `Variable4`. Luego, se imprimirá el valor de `Variable4`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/20333986-0812-4435-8873-3959415b0da5)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/714e9036-afce-4efb-a157-79d8f0403690)
 
 ***
 
@@ -113,4 +113,23 @@ Reporte Imprimir el resultado
 
 Este ejemplo elevará 2 a la potencia de 3 y guardará el resultado en la variable `Variable5`. Luego, se imprimirá el valor de `Variable5`.
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/f31194ce-0377-4e74-89cc-bd87130cdab4)
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/8df18f2d-5bb3-4450-8560-ffdcb33d8615)
+
+***
+
+* ***6. Decremento (MM*)**
+El operador -- se utiliza para disminuir el valor de una variable en 1.
+
+Ejemplo de uso:
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/14a218df-c836-46eb-9a50-7a8f497f2b4f)
+
+***
+
+* ***7. Incremento (MM*)**
+El operador -- se utiliza para disminuir el valor de una variable en 1.
+
+Ejemplo de uso:
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163683488/566671f0-3091-4090-ac9c-64d088a6717c)
+
