@@ -395,25 +395,25 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 `graduacionDP*`
 
-    `ordinario metodo nombre calcularAreaAP**nombre baseC* nombre alturaCP* LA*`
+`ordinario metodo nombre calcularAreaAP**nombre baseC* nombre alturaCP* LA*`
 
-        `graduacion base SP* altura SI* SM* base SM* altura CP*`
+`graduacion base SP* altura SI* SM* base SM* altura CP*`
 
-   `LC*`
+`LC*`
 
-    `ordinario metodo nombre calcularPerimetroAP*nombre baseC* nombre alturaCP* LA*`
+`ordinario metodo nombre calcularPerimetroAP*nombre baseC* nombre alturaCP* LA*`
 
-        `graduacion 2 SM* AP* base SM* altura CP* CP*`
+`graduacion 2 SM* AP* base SM* altura CP* CP*`
 
-   `LC*`
+`LC*`
 
 `LC*`
 
 `inge ingreso ordinarioAP*CP* LA*`
 
-    `Rectangulo rect; dire1 base base base SI* AP* 5 SM* 5CP* dire1 altura altura altura `SI* AP* 3 SM* 3CP*`
+`Rectangulo rect; dire1 base base base SI* AP* 5 SM* 5CP* dire1 altura altura altura `SI* AP* 3 SM* 3CP*`
 
-    `creditos titulo rect calcularAreaAP*baseC* alturaCP* creditos titulo rect` 
+`creditos titulo rect calcularAreaAP*baseC* alturaCP* creditos titulo rect` 
 
 `calcularPerimetroAP*baseC* alturaCP*`
 
@@ -430,19 +430,19 @@ También conocida como enum,es un tipo de dato que permite definir un conjunto d
 
 * ### Ejemplo
 
-graduacion dire1 enum DiasSemana LA*
-    LunesC*
-    MartesC*
-    MiércolesC*
-    JuevesC*
-    ViernesC*
-    SábadoC*
-    Domingo
-LC*
+`graduacion dire1 enum DiasSemana LA*`
+`LunesC*`
+`MartesC*`
+`MiércolesC*`
+`JuevesC*`
+`ViernesC*`
+`SábadoC*`
+`Domingo`
+`LC*`
 
-inge ingreso ordinarioAP*CP* LA*
-    DiasSemana dia SI* Martes
-    creditos titulo SC*El día de la semana esDP* SC* dia
-LC*
+`inge ingreso ordinarioAP*CP* LA*`
+`DiasSemana dia SI* Martes`
+`creditos titulo SC*El día de la semana esDP* SC* dia`
+`LC*`
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/52945ab2-ff8a-4628-aec9-5852f26f1cba)
