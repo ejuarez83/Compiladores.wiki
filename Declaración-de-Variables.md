@@ -351,20 +351,29 @@ El alcance de una variable se refiere a la parte del código donde esa variable 
 
 `    reporte Imprimir el valor de 'grado' dentro de la función`
 
-`    titulo SC* grado SC*``
+`    titulo SC* grado SC*`
 
 `LC*`
 
-``inge aula ordinario AP***CP* AC*``
-``    reporte Declaración de variable local 'grado'``
-``    dire1 grado grado grado SI* AP*** 3 SM*** 3CP*``
-``    reporte Imprimir el valor de 'grado' dentro de la función inge``
-``    titulo SC* grado SC*``
-``    reporte Llamar a la función 'alcanceVariable' para mostrar el alcance de la variable local 'grado'``
-``    creditos sede alcanceVariable AP***CP*``
-``    reporte Imprimir el valor de la variable global 'aula'``
-``    Titulo SC* aula SC*``
-``LC*``
+`inge aula ordinario AP***CP* AC*`
+
+`    reporte Declaración de variable local 'grado'`
+
+`    dire1 grado grado grado SI* AP*** 3 SM*** 3CP*`
+
+`    reporte Imprimir el valor de 'grado' dentro de la función inge`
+
+`    titulo SC* grado SC*`
+
+`    reporte Llamar a la función 'alcanceVariable' para mostrar el alcance de la variable local 'grado'`
+
+`    creditos sede alcanceVariable AP***CP*`
+
+`    reporte Imprimir el valor de la variable global 'aula'`
+
+`    Titulo SC* aula SC*`
+
+`LC*`
 
 
 ![image](https://github.com/ejuarez83/Compiladores/assets/163683488/1a022821-0589-44fe-8fa4-35201d4a7d97)
