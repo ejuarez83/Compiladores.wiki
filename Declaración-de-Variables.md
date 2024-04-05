@@ -198,7 +198,7 @@ Reporte ciclo for para imprimir los números del 1 al 10
 
 `LC*`
 
-![image](https://github.com/ejuarez83/Compiladores/assets/163564619/edd4265d-0236-4306-aba6-afad07f15ad0)
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/ee76f955-d2d5-4655-bb14-fc0e4800cc05)
 
 
 
