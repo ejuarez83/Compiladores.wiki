@@ -127,7 +127,7 @@ Ejemplo de uso:
 
 ***
 
-* ***7. Incremento (MM*)**
+* ***7. Incremento (MP*)**
 
 El operador de incremento (++), cuando se coloca después de una variable (postincremento), aumenta el valor de esa variable en 1 después de usar su valor actual en la expresión en la que aparece. Si se coloca antes de la variable (preincremento), aumenta el valor de la variable en 1 antes de usar su valor actual en la expresión en la que aparece.
 
