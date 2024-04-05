@@ -3,62 +3,24 @@ palabra
 * Definicion de funciones
 > Para definir funciones necesitamos usar la palabra reservada "tesis" que inicia la declaracion de la misma y para llamar una funcion podemos hacerlo con su nombre y parentesis, pudiendo ser asignado a una variable directamente.
 
-Leyenda: 
-palabras \space reservadas}$$
-
-$${\color{black}identificadores}$$
-
-$${\color{orange}cadenas \space y \space numeros}$$
-
-$${\color{red}operadores \space logicos, \space aritmeticos, \space y \space de \space asignacion}$$
-
-**$${\color{blue}signos \space de \space agrupacion \space y \space punteros}$$**
-
-$${\color{lightgreen}comentarios}$$
-
-$${\color{yellow}tipos \space de \space datos}$$
-
+* Para conocer la referencia del leguaje visita [Referencia del lenguaje](https://github.com/ejuarez83/Compiladores/wiki/Definicion-del-lenguaje)
 
 > La sintaxis es la siguiente:
-$${\color{blue}tesis \space \color{white}nombre \space \color{lightgreen}{github}}$$
-      <nombre> AP*<tipo parametro><parametro1>, <tipo_parametro><parametro2>CP* LA*
-       <code style="color :  aqua">TESTE</code>
-        tesoreria En esta seccion se pueden adicionar las acciones que se desean realizar
 
-        tesoreria con la palabra reservada ordinario se devuelve la llamada
-        ordinario <variable> PC*
-    LC*
+![image](https://github.com/ejuarez83/Compiladores/assets/112781378/21fe6b5c-22fd-420d-a423-eb1cc7fb346a)
+
+
+> Una funcion comun se veria asi:
+
+![image](https://github.com/ejuarez83/Compiladores/assets/112781378/6a597bd3-1bfb-4761-b85d-6c58a625025f)
+
+     
 
 > Para llamar la funcion se utiliza esta sintaxis
 
-    ordinario para asignarlo a una variable
-        graduacion codigo variable1 PC*
-        variable SI* <funcion> PC*
+![image](https://github.com/ejuarez83/Compiladores/assets/112781378/0c90f2d9-fbbc-4be0-82a0-757410e4b666)
 
-    ordinario para usarlo en una operacion directamente
-        graduacion codigo variable1 PC*
-        graduacion codigo variable2 PC*
 
-        variable1 SI* 25 PC*
-        variable2 SI* variable1+<funcion>AP* CP* PC*
-
-**Funciones predefinidas**
-
-* Concatenar
-
-Esta funcion predefinida del sistema llamada **coordinador** se utiliza para unir dos cadenas de texto. Su sintaxis es la siguiente:
-
-    coordinador AP*<texto1>,<texto2>CP* PC*
-
-Este es un ejemplo de su uso:
-    graduacion codigo variable1 PC*
-    variable1 SI* coordinador AP* SC*CasaSC* licenciatura SC* SC* licenciatura SC*ClubSC* PC*
     
-    titulo variable1 PC*
-    ordinario el resultado es el siguiente: Casa Club
+![image](https://github.com/ejuarez83/Compiladores/assets/112781378/926a842e-3b26-444a-8377-3cc9932b0432)
 
-> * Buscar
-> * A_Mayusculas
-> * A_Minusculas
-> * Promedio
-> * Numero_primo
