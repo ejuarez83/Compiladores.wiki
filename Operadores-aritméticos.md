@@ -3,6 +3,8 @@
 Los operadores aritméticos en el lenguaje MarGCode son esenciales para realizar operaciones matemáticas básicas entre números enteros. Estos operadores se utilizan para realizar cálculos numéricos y son fundamentales en la programación para manipular valores numéricos. A continuación, se presentan los operadores aritméticos admitidos en MarGCode:
 
 ***
+* Para conocer la referencia del leguaje visita [Referencia del lenguaje](https://github.com/ejuarez83/Compiladores/wiki/Definicion-del-lenguaje)
+***
 
 #  ***1. Suma (SM*)**
 
