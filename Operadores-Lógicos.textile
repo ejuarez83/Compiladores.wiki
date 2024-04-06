@@ -1,5 +1,9 @@
 Los operadores lógicos son símbolos que se utilizan para establecer una determinada relación entre dos datos, desde igualdad hasta la desigualdad total.  Se pueden usar en condicionantes para bloques o ciclos, y también para la asignación de valores.
 
+***
+* Para conocer la referencia del leguaje visita [Referencia del lenguaje](https://github.com/ejuarez83/Compiladores/wiki/Definicion-del-lenguaje)
+***
+
 Operadores lógicos admitidos:
 
 ***
