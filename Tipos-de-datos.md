@@ -1,6 +1,9 @@
 # Tipos de datos
  Los tipos de datos son fundamentales en la programación porque determinan cómo se almacenan y manipulan los datos en la memoria de la computadora. Al comprender los diferentes tipos de datos disponibles y cómo se utilizan, los programadores pueden escribir código más eficiente y preciso.
 
+***
+* Para conocer la referencia del leguaje visita [Referencia del lenguaje](https://github.com/ejuarez83/Compiladores/wiki/Definicion-del-lenguaje)
+***
 
 ## Dato tipo entero
  El tipo de dato entero es representado con la palabra reservada `"codigo"`.Abarca la totalidad de números enteros, es decir, números sin parte fraccionaria. Pueden ser positivos, negativos o cero.
