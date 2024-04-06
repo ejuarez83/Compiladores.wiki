@@ -5,6 +5,10 @@
 
 ***
 
+* Para conocer la referencia del leguaje visita [Referencia del lenguaje](https://github.com/ejuarez83/Compiladores/wiki/Definicion-del-lenguaje)
+
+***
+
 * ### Declaración de una variable tipo INT
 
 `codigo <nombre_variable> PC* => int miEntero;`
