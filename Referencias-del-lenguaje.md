@@ -4,12 +4,7 @@
 1. Procedimientos
 1. Funciones
 > * Funciones predefinidas
-> > 1. Concatenar
-> > 1. Buscar
-> > 1. A_Mayusculas
-> > 1. A_Minusculas
-> > 1. Promedio
-> > 1. Numero_primo 
-> * Definicion de funciones
+> 1. Definicion de funciones
+> 1. Aplicacion de funciones
 6. Tipos de datos
 7. [Declaracion de variables](https://github.com/ejuarez83/Compiladores/wiki/Declaracion-de-Variables)
