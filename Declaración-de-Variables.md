@@ -9,31 +9,44 @@
 
 `codigo <nombre_variable> PC* => int miEntero;`
 
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/0aacad67-817a-46af-89f2-d18ec44db052)
+
+
 * ****
 
 * ### Declaración de una variable tipo FLOAT
 
 `nombre <nombre_variable> PC* => float miFloat;`
 
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/5ad0825c-013a-4955-9afd-1cfc954a1442)
+
 * ****
 * ### Declaración de una variable tipo DOUBLE
 
 `ingenieria <nombre_variable> PC* => double miDouble;`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/94538502-30d9-4f0b-843f-16f15108b38a)
 
 * ****
 * ### Declaración de una variable tipo CHAR
 
 `carnet <nombre_variable> PC* => char miCaract;`
 
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/500d4ecd-11c4-4278-8a99-cd7b36deaa22)
+
 * ****
 * ### Declaración de una variable tipo BOOL
 
 `alumno <nombre_variable> PC* => bool miBooleano;`
 
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/02c57e59-c2a1-4cef-9e21-d6ed122b4a87)
+
 * ****
 * ### Declaración de una variable tipo STRING 
 
 `lenguaje <nombre_variable> PC* => int miString;`
+
+![image](https://github.com/ejuarez83/Compiladores/assets/163564619/6fd5d1b0-510c-4dfb-a621-7284963c97ab)
 
 
 ***
